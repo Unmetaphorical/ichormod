@@ -1,0 +1,6 @@
+logDirtBlock = true
+# Default: 42
+# Range: > 0
+magicNumber = 42
+magicNumberIntroduction = "The magic number is... "
+items = ["minecraft:iron_ingot"]

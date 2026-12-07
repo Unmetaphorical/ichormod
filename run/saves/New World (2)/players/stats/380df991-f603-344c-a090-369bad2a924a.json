@@ -1,0 +1,51 @@
+{
+  "stats": {
+    "minecraft:custom": {
+      "minecraft:time_since_rest": 46560,
+      "minecraft:walk_one_cm": 27923,
+      "minecraft:leave_game": 7,
+      "minecraft:walk_under_water_one_cm": 16218,
+      "minecraft:damage_dealt": 275,
+      "minecraft:play_time": 23280,
+      "minecraft:jump": 257,
+      "minecraft:time_since_death": 23280,
+      "minecraft:drop": 7,
+      "minecraft:sprint_one_cm": 31592,
+      "minecraft:open_chest": 1,
+      "minecraft:swim_one_cm": 3709,
+      "minecraft:total_world_time": 44423,
+      "minecraft:fly_one_cm": 101070,
+      "minecraft:walk_on_water_one_cm": 6822,
+      "minecraft:crouch_one_cm": 1638,
+      "minecraft:sneak_time": 1838
+    },
+    "minecraft:used": {
+      "minecraft:enderman_spawn_egg": 8,
+      "minecraft:obsidian": 7
+    },
+    "minecraft:picked_up": {
+      "minecraft:dirt": 3,
+      "minecraft:deepslate_redstone_ore": 1,
+      "minecraft:stone": 33,
+      "minecraft:deepslate": 34,
+      "minecraft:oak_sapling": 2,
+      "minecraft:kelp": 4,
+      "minecraft:tuff": 7,
+      "ichor:ichor_of_swiftness": 1,
+      "minecraft:leaf_litter": 25,
+      "minecraft:oak_log": 4,
+      "minecraft:sulfur": 9,
+      "ichor:ichor_of_gravity": 1,
+      "minecraft:cinnabar": 12,
+      "minecraft:granite": 6
+    },
+    "minecraft:dropped": {
+      "minecraft:oak_log": 1,
+      "minecraft:sulfur": 3,
+      "minecraft:tuff": 1,
+      "ichor:ichor_of_swiftness": 1,
+      "ichor:ichor_of_gravity": 1
+    }
+  },
+  "DataVersion": 5023
+}

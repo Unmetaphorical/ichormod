@@ -1,0 +1,11 @@
+/summon pig
+/summon wither
+/effect give Dev minecraft:health_boost infinite 10
+/effect give Dev minecraft:instant_health 100 200
+/summon minecraft:skeleton
+/summon minecraft:skeletont
+/summon minecraft:skeleton
+/summon minecraft:sheep 127.39 167.00 29.69
+/ichor unbound
+/ichor unbound Dev
+/ichor bound set gravity

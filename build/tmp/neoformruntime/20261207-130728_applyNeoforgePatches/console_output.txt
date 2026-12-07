@@ -1,0 +1,28 @@
+--------------------------------------------------------------------------------
+
+Command-Line:
+ - C:\Users\Unmet\.gradle\jdks\eclipse_adoptium-25-amd64-windows\jdk-25.0.5.1+2\bin\java.exe
+ - --sun-misc-unsafe-memory-access=allow
+ - -jar
+ - C:\Users\Unmet\.gradle\caches\modules-2\files-2.1\io.codechicken\DiffPatch\2.0.0.36\5b32f9baa0c0371c0dc80a3b88794960af0c6b44\DiffPatch-2.0.0.36-all.jar
+ - C:\Users\Unmet\.gradle\caches\neoformruntime\intermediate_results\patch_f2e0a6a846905c928bcfffabd1c1717f97b5b274_output.zip
+ - ./patches
+ - --patch
+ - --archive
+ - ZIP
+ - --output
+ - ./output.zip
+ - --log-level
+ - WARN
+ - --mode
+ - OFFSET
+ - --archive-rejects
+ - ZIP
+ - --reject
+ - ./outputRejects.zip
+ - --base-path-prefix
+ - a/
+ - --modified-path-prefix
+ - b/
+--------------------------------------------------------------------------------
+

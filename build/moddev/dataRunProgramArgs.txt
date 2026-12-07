@@ -1,0 +1,17 @@
+# Main Class
+net.neoforged.fml.startup.DataClient
+
+# NeoForge Run-Type Program Arguments
+--assetIndex
+34
+--assetsDir
+C:\\Users\\Unmet\\.gradle\\caches\\neoformruntime\\assets
+
+# User Supplied Program Arguments
+--mod
+ichor
+--all
+--output
+C:\\Users\\Unmet\\IdeaProjects\\Ichor\\src\\generated\\resources
+--existing
+C:\\Users\\Unmet\\IdeaProjects\\Ichor\\src\\main\\resources

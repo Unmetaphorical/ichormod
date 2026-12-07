@@ -1,0 +1,107 @@
+---- Minecraft Crash Report ----
+// You should try our sister game, Minceraft!
+
+Time: 2026-12-07 16:42:50
+Description: Exception in server tick loop
+
+java.lang.NullPointerException: Cannot invoke "it.unimi.dsi.fastutil.objects.ReferenceArrayList.get(int)" because "this.wrapped" is null
+	at it.unimi.dsi.fastutil.objects.ReferenceOpenHashSet$SetIterator.next(ReferenceOpenHashSet.java:522) ~[fastutil-8.5.18.jar:?] {}
+	at TRANSFORMER/minecraft@26.3/net.minecraft.server.level.DistanceManager.runAllUpdates(DistanceManager.java:79) ~[minecraft-patched-26.3.0.119.jar:?] {}
+	at TRANSFORMER/minecraft@26.3/net.minecraft.server.level.ServerChunkCache.runDistanceManagerUpdates(ServerChunkCache.java:292) ~[minecraft-patched-26.3.0.119.jar:?] {neoforge:access_transformer}
+	at TRANSFORMER/minecraft@26.3/net.minecraft.server.level.ServerChunkCache$MainThreadExecutor.pollTask(ServerChunkCache.java:635) ~[minecraft-patched-26.3.0.119.jar:?] {}
+	at TRANSFORMER/minecraft@26.3/net.minecraft.server.level.ServerChunkCache.pollTask(ServerChunkCache.java:288) ~[minecraft-patched-26.3.0.119.jar:?] {neoforge:access_transformer}
+	at TRANSFORMER/minecraft@26.3/net.minecraft.server.MinecraftServer.pollTaskInternal(MinecraftServer.java:908) ~[minecraft-patched-26.3.0.119.jar:?] {neoforge:access_transformer}
+	at TRANSFORMER/minecraft@26.3/net.minecraft.server.MinecraftServer.pollTask(MinecraftServer.java:896) ~[minecraft-patched-26.3.0.119.jar:?] {neoforge:access_transformer}
+	at TRANSFORMER/minecraft@26.3/net.minecraft.util.thread.BlockableEventLoop.managedBlock(BlockableEventLoop.java:149) ~[minecraft-patched-26.3.0.119.jar:?] {neoforge:access_transformer}
+	at TRANSFORMER/minecraft@26.3/net.minecraft.server.MinecraftServer.waitUntilNextTick(MinecraftServer.java:869) ~[minecraft-patched-26.3.0.119.jar:?] {neoforge:access_transformer}
+	at TRANSFORMER/minecraft@26.3/net.minecraft.server.MinecraftServer.runServer(MinecraftServer.java:765) [minecraft-patched-26.3.0.119.jar:?] {neoforge:access_transformer}
+	at TRANSFORMER/minecraft@26.3/net.minecraft.server.MinecraftServer.lambda$spin$0(MinecraftServer.java:300) [minecraft-patched-26.3.0.119.jar:?] {neoforge:access_transformer}
+	at java.base/java.lang.Thread.run(Thread.java:1474) [?:?] {}
+
+
+A detailed walkthrough of the error, its code path and all known details is as follows:
+---------------------------------------------------------------------------------------
+
+-- System Details --
+Details:
+	Minecraft Version: 26.3
+	Minecraft Version ID: 26.3
+	Operating System: Windows 11 (amd64) version 10.0
+	Java Version: 25.0.5.1, Eclipse Adoptium
+	Java VM Version: OpenJDK 64-Bit Server VM (mixed mode, sharing), Eclipse Adoptium
+	Memory: 510870608 bytes (487 MiB) / 1543503872 bytes (1472 MiB) up to 8367636480 bytes (7980 MiB)
+	Memory (heap): init: 500MiB, used: 980MiB, committed: 1472MiB, max: 7980MiB
+	Memory (non-heap): init: 007MiB, used: 226MiB, committed: 259MiB, max: 000MiB
+	CPUs: 16
+	Processor Vendor: AuthenticAMD
+	Processor Name: AMD Ryzen 7 9800X3D 8-Core Processor           
+	Identifier: AuthenticAMD Family 26 Model 68 Stepping 0
+	Microarchitecture: unknown
+	Frequency (GHz): 4.70
+	Number of physical packages: 1
+	Number of physical CPUs: 8
+	Number of logical CPUs: 16
+	Graphics card #0 name: AMD Radeon(TM) Graphics
+	Graphics card #0 vendor: Advanced Micro Devices, Inc.
+	Graphics card #0 VRAM (MiB): 512.00
+	Graphics card #0 deviceId: VideoController1
+	Graphics card #0 versionInfo: 32.0.21042.62
+	Graphics card #1 name: NVIDIA GeForce RTX 5070
+	Graphics card #1 vendor: NVIDIA
+	Graphics card #1 VRAM (MiB): 12227.00
+	Graphics card #1 deviceId: VideoController2
+	Graphics card #1 versionInfo: 32.0.16.2114
+	Memory slot #0 capacity (MiB): 16384.00
+	Memory slot #0 clockSpeed (GHz): 4.80
+	Memory slot #0 type: DDR5
+	Memory slot #1 capacity (MiB): 16384.00
+	Memory slot #1 clockSpeed (GHz): 4.80
+	Memory slot #1 type: DDR5
+	Virtual memory max (MiB): 64678.29
+	Virtual memory used (MiB): 42209.61
+	Swap memory total (MiB): 32768.00
+	Swap memory used (MiB): 2295.32
+	Space in storage for jna.tmpdir (MiB): <path not set>
+	Space in storage for org.lwjgl.system.SharedLibraryExtractPath (MiB): <path not set>
+	Space in storage for io.netty.native.workdir (MiB): <path not set>
+	Space in storage for java.io.tmpdir (MiB): available: 233654.27, total: 1952796.00
+	Space in storage for workdir (MiB): available: 233654.27, total: 1952796.00
+	Operating System Version: Microsoft Windows 11 (Home) build 26300
+	Process Elevated: false
+	Process Loads: Uptime: 152s, user: 203s (133.89%), kernel: 110s (72.49%), total: 313s (206.38%)
+	Process Virtual Size (MiB): 3550.00
+	Process Resident Size (MiB): 2239.39
+	JVM Flags: 1 total; -XX:StackShadowPages=32
+	Debug Flags: 0 total; 
+	Server Running: false
+	Player Count: 0 / 8; []
+	Active Data Packs: vanilla, mod_data, mod/ichor, mod/neoforge
+	Available Data Packs: minecart_improvements, redstone_experiments, trade_rebalance, vanilla, mod/ichor, mod/neoforge, mod_data
+	Enabled Feature Flags: minecraft:vanilla
+	World Generation: Stable
+	World Seed: 1578541829712929967
+	Suppressed Exceptions: ~~NONE~~
+	Type: Integrated Server
+	Is Modded: Definitely; Client brand changed to 'neoforge'; Server brand changed to 'neoforge'
+	Launched Version: 26.3.0.119
+	Class Processors: 
+		04.09%: neoforge:access_transformer
+		00.00%: neoforge:neoforge_dev_dist_cleaner
+		00.00%: neoforge:mixin_frame_context
+		00.00%: neoforge:computing_frames (marker)
+		00.00%: neoforge:runtime_enum_extender
+		00.05%: neoforge:mixin
+		00.00%: neoforge:simple_processors_default (marker)
+		00.01%: neoforge.coremods:field_to_getter.net.minecraft.world.entity.entity
+		00.01%: neoforge.coremods:field_to_getter.net.minecraft.world.level.biome.biome
+		00.01%: neoforge.coremods:field_to_getter.net.minecraft.world.level.block.entity.blockentity
+		00.01%: neoforge.coremods:field_to_getter.net.minecraft.world.level.block.flowerpotblock
+		00.01%: neoforge.coremods:field_to_getter.net.minecraft.world.level.levelgen.structure.structure
+		00.25%: neoforge.coremods:method_redirector
+	Mod List: 
+		main                                              |Ichor                         |ichor                         |1.0                 |Manifest: NOSIGNATURE
+		minecraft-patched-26.3.0.119.jar                  |Minecraft                     |minecraft                     |26.3                |Manifest: NOSIGNATURE
+		neoforge-26.3.0.119-universal.jar                 |NeoForge                      |neoforge                      |26.3.0.119          |Manifest: NOSIGNATURE
+	Crash Report UUID: abfecc91-8b05-4757-8c01-11b525a3a492
+	FML: 12.0.17
+	NeoForge: 26.3.0.119

@@ -1,0 +1,43 @@
+{
+  "stats": {
+    "minecraft:used": {
+      "minecraft:mutton": 1,
+      "minecraft:brown_egg": 1
+    },
+    "minecraft:killed": {
+      "minecraft:skeleton": 4,
+      "minecraft:cow": 1
+    },
+    "minecraft:picked_up": {
+      "minecraft:porkchop": 2,
+      "minecraft:white_wool": 3,
+      "minecraft:mutton": 4,
+      "minecraft:brown_egg": 1,
+      "minecraft:bone": 3,
+      "minecraft:arrow": 10,
+      "minecraft:beef": 1
+    },
+    "minecraft:custom": {
+      "minecraft:time_since_rest": 20312,
+      "minecraft:walk_one_cm": 12867,
+      "minecraft:leave_game": 4,
+      "minecraft:mob_kills": 8,
+      "minecraft:walk_under_water_one_cm": 857,
+      "minecraft:damage_taken": 110,
+      "minecraft:damage_dealt": 45,
+      "minecraft:play_time": 10156,
+      "minecraft:jump": 280,
+      "minecraft:time_since_death": 10156,
+      "minecraft:sprint_one_cm": 29708,
+      "minecraft:fall_one_cm": 8550,
+      "minecraft:swim_one_cm": 512,
+      "minecraft:total_world_time": 22024,
+      "minecraft:fly_one_cm": 70430,
+      "minecraft:walk_on_water_one_cm": 902,
+      "minecraft:crouch_one_cm": 1195,
+      "minecraft:sneak_time": 798,
+      "minecraft:climb_one_cm": 578
+    }
+  },
+  "DataVersion": 5023
+}

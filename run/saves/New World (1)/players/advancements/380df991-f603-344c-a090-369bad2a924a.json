@@ -1,0 +1,90 @@
+{
+  "minecraft:adventure/adventuring_time": {
+    "criteria": {
+      "minecraft:flower_forest": "2026-12-07 14:23:09 -0500",
+      "minecraft:old_growth_birch_forest": "2026-12-07 15:04:28 -0500",
+      "minecraft:beach": "2026-12-07 17:07:45 -0500",
+      "minecraft:forest": "2026-12-07 14:56:02 -0500",
+      "minecraft:taiga": "2026-12-07 15:04:46 -0500",
+      "minecraft:sparse_jungle": "2026-12-07 15:16:02 -0500",
+      "minecraft:sunflower_plains": "2026-12-07 13:59:07 -0500",
+      "minecraft:river": "2026-12-07 14:10:37 -0500",
+      "minecraft:birch_forest": "2026-12-07 15:04:21 -0500",
+      "minecraft:plains": "2026-12-07 13:58:24 -0500"
+    },
+    "done": false
+  },
+  "minecraft:recipes/decorations/crafting_table": {
+    "criteria": {
+      "unlock_right_away": "2026-12-07 13:58:24 -0500"
+    },
+    "done": true
+  },
+  "minecraft:recipes/transportation/acacia_boat": {
+    "criteria": {
+      "in_water": "2026-12-07 13:59:16 -0500"
+    },
+    "done": true
+  },
+  "minecraft:recipes/transportation/bamboo_raft": {
+    "criteria": {
+      "in_water": "2026-12-07 13:59:16 -0500"
+    },
+    "done": true
+  },
+  "minecraft:recipes/transportation/birch_boat": {
+    "criteria": {
+      "in_water": "2026-12-07 13:59:16 -0500"
+    },
+    "done": true
+  },
+  "minecraft:recipes/transportation/cherry_boat": {
+    "criteria": {
+      "in_water": "2026-12-07 13:59:16 -0500"
+    },
+    "done": true
+  },
+  "minecraft:recipes/transportation/dark_oak_boat": {
+    "criteria": {
+      "in_water": "2026-12-07 13:59:16 -0500"
+    },
+    "done": true
+  },
+  "minecraft:recipes/transportation/jungle_boat": {
+    "criteria": {
+      "in_water": "2026-12-07 13:59:16 -0500"
+    },
+    "done": true
+  },
+  "minecraft:recipes/transportation/mangrove_boat": {
+    "criteria": {
+      "in_water": "2026-12-07 13:59:16 -0500"
+    },
+    "done": true
+  },
+  "minecraft:recipes/transportation/oak_boat": {
+    "criteria": {
+      "in_water": "2026-12-07 13:59:16 -0500"
+    },
+    "done": true
+  },
+  "minecraft:recipes/transportation/pale_oak_boat": {
+    "criteria": {
+      "in_water": "2026-12-07 13:59:16 -0500"
+    },
+    "done": true
+  },
+  "minecraft:recipes/transportation/poplar_boat": {
+    "criteria": {
+      "in_water": "2026-12-07 13:59:16 -0500"
+    },
+    "done": true
+  },
+  "minecraft:recipes/transportation/spruce_boat": {
+    "criteria": {
+      "in_water": "2026-12-07 13:59:16 -0500"
+    },
+    "done": true
+  },
+  "DataVersion": 5023
+}

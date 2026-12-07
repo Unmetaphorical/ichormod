@@ -1,0 +1,23 @@
+{
+  "stats": {
+    "minecraft:picked_up": {
+      "ichor:ichor_of_swiftness": 3
+    },
+    "minecraft:custom": {
+      "minecraft:sprint_one_cm": 51492,
+      "minecraft:time_since_rest": 6982,
+      "minecraft:walk_one_cm": 2981,
+      "minecraft:total_world_time": 8551,
+      "minecraft:leave_game": 6,
+      "minecraft:fly_one_cm": 54172,
+      "minecraft:play_time": 3491,
+      "minecraft:jump": 112,
+      "minecraft:time_since_death": 3491,
+      "minecraft:drop": 3
+    },
+    "minecraft:dropped": {
+      "ichor:ichor_of_swiftness": 3
+    }
+  },
+  "DataVersion": 5023
+}
